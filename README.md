@@ -53,6 +53,7 @@ Prices start from a published figure on every service page: [thecodemed.com/serv
 
 - **[thecodemed.com](https://thecodemed.com)** — the clinic. Static Astro on Cloudflare, strict CSP, no trackers, 100/100/100/100 Lighthouse.
 - **[coffee.thecodemed.com](https://coffee.thecodemed.com)** — Second Crack, a fictional Dubai café whose hero is a live 3D film driven by scroll. Complete with JavaScript off. Lighthouse 94 on a phone.
+- **[books.thecodemed.com](https://books.thecodemed.com)** — Bayt Al Hikaya, a fictional Dubai bookshop: a 3D shelf, every book in 3D, Arabic and English, and the whole back room behind it (orders, inventory, promotions, content, reports, staff roles, audit log). Sample orders, no real payments.
 
 More on the [case studies page](https://thecodemed.com/work/). Client work is confidential and anonymised; most repositories here are private for that reason.
 
