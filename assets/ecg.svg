@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="60" viewBox="0 0 1200 60" role="presentation">
+  <defs>
+    <filter id="g" x="-10%" y="-100%" width="120%" height="300%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>.l{stroke-dasharray:1300;stroke-dashoffset:1300;animation:d 3s cubic-bezier(.4,0,.2,1) forwards}@keyframes d{to{stroke-dashoffset:0}}</style>
+  </defs>
+  <path class="l" filter="url(#g)" fill="none" stroke="#1fe3bd" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+    d="M 0 30 H 300 l 8 -10 l 10 22 l 10 -36 l 10 38 l 8 -14 H 860 l 8 -8 l 10 18 l 10 -30 l 10 32 l 8 -12 H 1200"/>
+</svg>
